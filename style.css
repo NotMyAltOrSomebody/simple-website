@@ -1,0 +1,45 @@
+:root {
+		--base-color: #fff5ee;	/*fff5ee*/
+		--text-color: #050505;
+		
+}
+
+* {
+	box-sizing: border-box; /*idk*/
+	margin: 0px auto;
+	padding: 0px auto;
+}
+	
+header {
+		display: flex;
+		justify-content: center;
+}
+	
+div {
+		display: flex;
+		justify-content: center;
+}
+	
+body {
+		background-color: var(--base-color);
+		color: var(--text-color);
+		font-size: x-large;
+		max-width: 500px;
+		margin: 0px auto;
+		padding: 0px auto;
+}
+
+
+	
+table,
+th,
+td {
+		text-align: center;
+		border: 2px solid #000000;
+		border-collapse: collapse;
+		padding: 4px;
+}
+	
+a {
+		color: #0038b8;
+}
